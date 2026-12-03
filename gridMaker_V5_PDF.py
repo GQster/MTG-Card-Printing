@@ -122,7 +122,7 @@ HOW TO USE
     rowPos = [top  + i * (card_h + gap) for i in range(rows)]
 
     # no file-type prompt: gather JPG/JPEG/PNG files automatically (case-insensitive)
-    pdfName = input("Name the PDF (blank = 'cards-grid'): ").strip() or "cards-grid"
+    pdfName = input("Name the PDF (blank = 'card-grid'): ").strip() or "card-grid"
     pdfName = os.path.basename(os.path.normpath(pdfName))
     if pdfName.lower().endswith(".pdf"):
         pdfName = pdfName[:-4]
