@@ -44,7 +44,7 @@ CARD_MM = (63, 88)  # real MTG card size
 PRINTER_FIX_MM = 1.5    # the printer prints cards ~1.5 mm short on every side, so add it back
 card_w = round((CARD_MM[0] + 2 * PRINTER_FIX_MM) / 25.4 * DPI)    # 780 px
 card_h = round((CARD_MM[1] + 2 * PRINTER_FIX_MM) / 25.4 * DPI)    # 1075 px
-gap = 12            # ~1 mm between cards
+gap = 1             # 1 px white line between cards, cut down the middle of it
 
 dirname = "images"
 filename_list = []
