@@ -12,3 +12,5 @@ script outputs a pdf of 3x3 images like so:
 
 <img width="477" height="619" alt="image" src="https://github.com/user-attachments/assets/e2a886f9-6515-4de9-ab31-105fffb76995" />
 
+
+a good place to get the images is from https://mpcfill.com/ 
