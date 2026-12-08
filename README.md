@@ -1,5 +1,5 @@
 # MTG Card grid maker
-turns a folder (`/images`) of `jpg`/`png` files into a pdf grid ready for printing. 
+turns a folder (`/images`) of `jpg`/`png` files into a pdf grid ready for printing of proxies. 
 
 ## How To:
 - put images in the `/images` folder next to this script,
